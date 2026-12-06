@@ -1,0 +1,4 @@
+# Dati scaricati a ogni esecuzione: non serve salvarli nel repository
+dati/
+.ipynb_checkpoints/
+__pycache__/

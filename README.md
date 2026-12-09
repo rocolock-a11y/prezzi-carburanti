@@ -17,9 +17,9 @@ Dati del 5 dicembre 2026.
 - In **autostrada** la benzina self costa in media **3,2 cent** in più al litro.
 - In **provincia di Bari** il prezzo medio è in linea con l'Italia (1,902 €). Scegliendo il distributore più economico invece di uno nella media si risparmiano circa 6,60 € su un pieno.
 
-![Quanti distributori stanno sotto 1,90 €, per marchio](grafici/marchi_sotto_1_90.png)
+![Quanti distributori stanno sotto 1,90 €, per marchio](marchi_sotto_1_90.png)
 
-![Prezzo medio della benzina self per regione](grafici/regioni.png)
+![Prezzo medio della benzina self per regione](regioni.png)
 
 ## Cosa fa il codice
 
